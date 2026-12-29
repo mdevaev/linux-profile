@@ -1,6 +1,10 @@
+shopt -s histappend
+export HISTCONTROL=ignoreboth:erasedups
+export HISTSIZE=10000
+
 export EDITOR=vim
 export PAGER=less
-which chromium >/dev/null 2>&1 && export BROWSER=chromium
+which firefox >/dev/null 2>&1 && export BROWSER=firefox
 
 
 # If not running interactively, don't do anything
@@ -19,6 +23,7 @@ alias cls='clear; clear'
 alias cpr='rsync -ur --progress'
 alias mvr='rsync -ur --progress --remove-sent-files'
 alias git='LANG=C git'
+alias pwgen='pwgen -1 16'
 
 fv() {
 	local search=""
@@ -42,8 +47,8 @@ cred='\[\e[1;31m\]'   # Red
 cgrn='\[\e[1;32m\]'   # Green
 cblue='\[\e[1;34m\]'  # Blue
 ccyn='\[\e[1;36m\]'   # Cyan
-cbrwn='\[\e[1;33m\]'  # Brown
-cmgn='\[\e[1;35m\]'   # Dark Brown
+cbrwn='\[\e[93m\]'  # Brown
+cmgn='\[\e[95m\]'   # Dark Brown
 txtrst='\[\e[0m\]'      # Text Reset
 
 prompt_user() {
